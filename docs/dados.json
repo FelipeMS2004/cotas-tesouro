@@ -1,5 +1,5 @@
 {
- "consultado_em": "2026-12-03T17:30:26-03:00",
+ "consultado_em": "2026-12-03T17:45:22-03:00",
  "erro": null,
  "data": "2026-12-03",
  "precificacao_td": "2026-12-03T15:21:47.703",
@@ -18,15 +18,6 @@
    "taxa_compra": 14.3,
    "pu_venda": 506.91,
    "taxa_venda": 14.42
-  },
-  "IPCA+ 2032": {
-   "nome": "Tesouro IPCA+ 2032",
-   "vencimento": "2032-08-15",
-   "indexador": "IPCA+",
-   "pu_compra": 3184.28,
-   "taxa_compra": 7.45,
-   "pu_venda": 3164.22,
-   "taxa_venda": 7.57
   },
   "Renda+ 2045": {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2045",
