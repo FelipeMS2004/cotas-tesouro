@@ -1,8 +1,8 @@
 {
- "consultado_em": "2026-12-03T13:00:32-03:00",
+ "consultado_em": "2026-12-03T13:15:30-03:00",
  "erro": null,
  "data": "2026-12-03",
- "precificacao_td": "2026-12-03T11:51:30.750",
+ "precificacao_td": "2026-12-03T13:02:08.953",
  "ordem": [
   "Renda+ 2065",
   "Renda+ 2045",
@@ -16,7 +16,7 @@
    "indexador": "Prefixado",
    "pu_compra": 514.58,
    "taxa_compra": 14.08,
-   "pu_venda": 511.59,
+   "pu_venda": 511.86,
    "taxa_venda": 14.2
   },
   "IPCA+ 2032": {
@@ -25,7 +25,7 @@
    "indexador": "IPCA+",
    "pu_compra": 3189.33,
    "taxa_compra": 7.42,
-   "pu_venda": 3167.95,
+   "pu_venda": 3169.22,
    "taxa_venda": 7.54
   },
   "Renda+ 2045": {
@@ -34,7 +34,7 @@
    "indexador": "IPCA+",
    "pu_compra": 767.29,
    "taxa_compra": 7.07,
-   "pu_venda": 745.22,
+   "pu_venda": 745.51,
    "taxa_venda": 7.19
   },
   "Renda+ 2065": {
@@ -43,7 +43,7 @@
    "indexador": "IPCA+",
    "pu_compra": 193.15,
    "taxa_compra": 7.12,
-   "pu_venda": 183.48,
+   "pu_venda": 183.54,
    "taxa_venda": 7.24
   }
  },
@@ -102,6 +102,35 @@
      "pu_compra": 193.15,
      "taxa_compra": 7.12,
      "pu_venda": 183.48,
+     "taxa_venda": 7.24
+    }
+   }
+  },
+  {
+   "precificacao": "2026-12-03T13:02:08.953",
+   "titulos": {
+    "LTN 2032": {
+     "pu_compra": 514.58,
+     "taxa_compra": 14.08,
+     "pu_venda": 511.86,
+     "taxa_venda": 14.2
+    },
+    "IPCA+ 2032": {
+     "pu_compra": 3189.33,
+     "taxa_compra": 7.42,
+     "pu_venda": 3169.22,
+     "taxa_venda": 7.54
+    },
+    "Renda+ 2045": {
+     "pu_compra": 767.29,
+     "taxa_compra": 7.07,
+     "pu_venda": 745.51,
+     "taxa_venda": 7.19
+    },
+    "Renda+ 2065": {
+     "pu_compra": 193.15,
+     "taxa_compra": 7.12,
+     "pu_venda": 183.54,
      "taxa_venda": 7.24
     }
    }
