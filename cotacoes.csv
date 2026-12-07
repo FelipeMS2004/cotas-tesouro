@@ -4143,3 +4143,7 @@ data,horario,capturado_as,titulo,pu_compra,taxa_compra,pu_venda,taxa_venda,preci
 2026-12-07,10h,11:15,Renda+ 2045,742.7,7.21,721.4,7.33,2026-12-07T09:31:40.430,
 2026-12-07,10h,11:15,IPCA+ 2032,3174.15,7.53,3152.92,7.65,2026-12-07T09:31:40.430,
 2026-12-07,10h,11:15,LTN 2032,506.34,14.47,503.4,14.59,2026-12-07T09:31:40.430,
+2026-12-07,10h,11:30,Renda+ 2065,,,,,,título não encontrado no feed
+2026-12-07,10h,11:30,Renda+ 2045,,,,,,título não encontrado no feed
+2026-12-07,10h,11:30,IPCA+ 2032,,,,,,título não encontrado no feed
+2026-12-07,10h,11:30,LTN 2032,,,,,,título não encontrado no feed
