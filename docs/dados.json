@@ -1,8 +1,8 @@
 {
- "consultado_em": "2026-12-08T09:15:23-03:00",
+ "consultado_em": "2026-12-08T09:30:28-03:00",
  "erro": null,
- "data": "2026-12-07",
- "precificacao_td": "2026-12-07T18:00:02.660",
+ "data": "2026-12-08",
+ "precificacao_td": "2026-12-08T09:25:34.187",
  "ordem": [
   "Renda+ 2065",
   "Renda+ 2045",
@@ -14,211 +14,66 @@
    "nome": "Tesouro Prefixado 2032",
    "vencimento": "2032-01-01",
    "indexador": "Prefixado",
-   "pu_compra": 507.9,
-   "taxa_compra": 14.4,
-   "pu_venda": 505.23,
-   "taxa_venda": 14.52
+   "pu_compra": 503.5,
+   "taxa_compra": 14.61,
+   "pu_venda": 500.59,
+   "taxa_venda": 14.73
   },
   "IPCA+ 2032": {
    "nome": "Tesouro IPCA+ 2032",
    "vencimento": "2032-08-15",
    "indexador": "IPCA+",
-   "pu_compra": 3172.49,
-   "taxa_compra": 7.54,
-   "pu_venda": 3152.54,
-   "taxa_venda": 7.66
+   "pu_compra": 3158.8,
+   "taxa_compra": 7.63,
+   "pu_venda": 3137.68,
+   "taxa_venda": 7.75
   },
   "Renda+ 2045": {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2045",
    "vencimento": "2064-12-15",
    "indexador": "IPCA+",
-   "pu_compra": 744.48,
-   "taxa_compra": 7.2,
-   "pu_venda": 723.42,
-   "taxa_venda": 7.32
+   "pu_compra": 735.91,
+   "taxa_compra": 7.25,
+   "pu_venda": 714.83,
+   "taxa_venda": 7.37
   },
   "Renda+ 2065": {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2065",
    "vencimento": "2084-12-15",
    "indexador": "IPCA+",
-   "pu_compra": 184.51,
-   "taxa_compra": 7.23,
-   "pu_venda": 175.35,
-   "taxa_venda": 7.35
+   "pu_compra": 180.71,
+   "taxa_compra": 7.28,
+   "pu_venda": 171.68,
+   "taxa_venda": 7.4
   }
  },
  "historico": [
   {
-   "precificacao": "2026-12-07T09:31:40.430",
+   "precificacao": "2026-12-08T09:25:34.187",
    "titulos": {
     "LTN 2032": {
-     "pu_compra": 506.34,
-     "taxa_compra": 14.47,
-     "pu_venda": 503.4,
-     "taxa_venda": 14.59
+     "pu_compra": 503.5,
+     "taxa_compra": 14.61,
+     "pu_venda": 500.59,
+     "taxa_venda": 14.73
     },
     "IPCA+ 2032": {
-     "pu_compra": 3174.15,
-     "taxa_compra": 7.53,
-     "pu_venda": 3152.92,
-     "taxa_venda": 7.65
+     "pu_compra": 3158.8,
+     "taxa_compra": 7.63,
+     "pu_venda": 3137.68,
+     "taxa_venda": 7.75
     },
     "Renda+ 2045": {
-     "pu_compra": 742.7,
-     "taxa_compra": 7.21,
-     "pu_venda": 721.4,
-     "taxa_venda": 7.33
+     "pu_compra": 735.91,
+     "taxa_compra": 7.25,
+     "pu_venda": 714.83,
+     "taxa_venda": 7.37
     },
     "Renda+ 2065": {
-     "pu_compra": 182.18,
-     "taxa_compra": 7.26,
-     "pu_venda": 173.07,
-     "taxa_venda": 7.38
-    }
-   }
-  },
-  {
-   "precificacao": "2026-12-07T11:59:10.660",
-   "titulos": {
-    "LTN 2032": {
-     "pu_compra": 512.17,
-     "taxa_compra": 14.21,
-     "pu_venda": 509.2,
-     "taxa_venda": 14.33
-    },
-    "IPCA+ 2032": {
-     "pu_compra": 3189.22,
-     "taxa_compra": 7.44,
-     "pu_venda": 3167.88,
-     "taxa_venda": 7.56
-    },
-    "Renda+ 2045": {
-     "pu_compra": 758.89,
-     "taxa_compra": 7.12,
-     "pu_venda": 737.09,
-     "taxa_venda": 7.24
-    },
-    "Renda+ 2065": {
-     "pu_compra": 190.9,
-     "taxa_compra": 7.15,
-     "pu_venda": 181.33,
-     "taxa_venda": 7.27
-    }
-   }
-  },
-  {
-   "precificacao": "2026-12-07T13:02:54.140",
-   "titulos": {
-    "LTN 2032": {
-     "pu_compra": 512.17,
-     "taxa_compra": 14.21,
-     "pu_venda": 509.47,
-     "taxa_venda": 14.33
-    },
-    "IPCA+ 2032": {
-     "pu_compra": 3189.22,
-     "taxa_compra": 7.44,
-     "pu_venda": 3169.15,
-     "taxa_venda": 7.56
-    },
-    "Renda+ 2045": {
-     "pu_compra": 758.89,
-     "taxa_compra": 7.12,
-     "pu_venda": 737.38,
-     "taxa_venda": 7.24
-    },
-    "Renda+ 2065": {
-     "pu_compra": 190.9,
-     "taxa_compra": 7.15,
-     "pu_venda": 181.41,
-     "taxa_venda": 7.27
-    }
-   }
-  },
-  {
-   "precificacao": "2026-12-07T15:27:25.043",
-   "titulos": {
-    "LTN 2032": {
-     "pu_compra": 512.17,
-     "taxa_compra": 14.21,
-     "pu_venda": 509.47,
-     "taxa_venda": 14.33
-    },
-    "IPCA+ 2032": {
-     "pu_compra": 3184.19,
-     "taxa_compra": 7.47,
-     "pu_venda": 3164.16,
-     "taxa_venda": 7.59
-    },
-    "Renda+ 2045": {
-     "pu_compra": 751.64,
-     "taxa_compra": 7.16,
-     "pu_venda": 730.36,
-     "taxa_venda": 7.28
-    },
-    "Renda+ 2065": {
-     "pu_compra": 188.47,
-     "taxa_compra": 7.18,
-     "pu_venda": 179.11,
-     "taxa_venda": 7.3
-    }
-   }
-  },
-  {
-   "precificacao": "2026-12-07T17:30:58.380",
-   "titulos": {
-    "LTN 2032": {
-     "pu_compra": 507.9,
-     "taxa_compra": 14.4,
-     "pu_venda": 505.23,
-     "taxa_venda": 14.52
-    },
-    "IPCA+ 2032": {
-     "pu_compra": 3172.49,
-     "taxa_compra": 7.54,
-     "pu_venda": 3152.54,
-     "taxa_venda": 7.66
-    },
-    "Renda+ 2045": {
-     "pu_compra": 744.48,
-     "taxa_compra": 7.2,
-     "pu_venda": 723.42,
-     "taxa_venda": 7.32
-    },
-    "Renda+ 2065": {
-     "pu_compra": 184.51,
-     "taxa_compra": 7.23,
-     "pu_venda": 175.35,
-     "taxa_venda": 7.35
-    }
-   }
-  },
-  {
-   "precificacao": "2026-12-07T18:00:02.660",
-   "titulos": {
-    "LTN 2032": {
-     "pu_compra": 507.9,
-     "taxa_compra": 14.4,
-     "pu_venda": 505.23,
-     "taxa_venda": 14.52
-    },
-    "IPCA+ 2032": {
-     "pu_compra": 3172.49,
-     "taxa_compra": 7.54,
-     "pu_venda": 3152.54,
-     "taxa_venda": 7.66
-    },
-    "Renda+ 2045": {
-     "pu_compra": 744.48,
-     "taxa_compra": 7.2,
-     "pu_venda": 723.42,
-     "taxa_venda": 7.32
-    },
-    "Renda+ 2065": {
-     "pu_compra": 184.51,
-     "taxa_compra": 7.23,
-     "pu_venda": 175.35,
-     "taxa_venda": 7.35
+     "pu_compra": 180.71,
+     "taxa_compra": 7.28,
+     "pu_venda": 171.68,
+     "taxa_venda": 7.4
     }
    }
   }
