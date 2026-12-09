@@ -1,5 +1,5 @@
 {
- "consultado_em": "2026-12-09T09:30:24-03:00",
+ "consultado_em": "2026-12-09T09:45:21-03:00",
  "erro": null,
  "data": "2026-12-09",
  "precificacao_td": "2026-12-09T09:29:34.657",
@@ -41,10 +41,10 @@
    "nome": "Tesouro Renda+ Aposentadoria Extra 2065",
    "vencimento": "2084-12-15",
    "indexador": "IPCA+",
-   "pu_compra": 183.03,
-   "taxa_compra": 7.25,
-   "pu_venda": 173.94,
-   "taxa_venda": 7.37
+   "pu_compra": 187.02,
+   "taxa_compra": 7.2,
+   "pu_venda": 177.67,
+   "taxa_venda": 7.32
   }
  },
  "historico": [
