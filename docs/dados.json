@@ -1,6 +1,6 @@
 {
- "consultado_em": "2026-12-09T15:00:32-03:00",
- "erro": null,
+ "consultado_em": "2026-12-09T15:15:22-03:00",
+ "erro": "resgatar: resposta sem títulos ({'TesouroLegado': [], 'Tesouro24x7': []})",
  "data": "2026-12-09",
  "precificacao_td": "2026-12-09T13:03:28.323",
  "ordem": [
