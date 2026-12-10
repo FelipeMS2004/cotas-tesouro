@@ -1,8 +1,8 @@
 {
- "consultado_em": "2026-12-10T15:30:30-03:00",
- "erro": "nenhum dos quatro títulos veio na resposta do Tesouro",
+ "consultado_em": "2026-12-10T15:45:26-03:00",
+ "erro": null,
  "data": "2026-12-10",
- "precificacao_td": "2026-12-10T13:02:53.563",
+ "precificacao_td": "2026-12-10T15:39:00.567",
  "ordem": [
   "Renda+ 2065",
   "Renda+ 2045",
@@ -14,10 +14,19 @@
    "nome": "Tesouro Prefixado 2032",
    "vencimento": "2032-01-01",
    "indexador": "Prefixado",
-   "pu_compra": 506.71,
-   "taxa_compra": 14.49,
-   "pu_venda": 504.05,
-   "taxa_venda": 14.61
+   "pu_compra": 509.16,
+   "taxa_compra": 14.38,
+   "pu_venda": 506.49,
+   "taxa_venda": 14.5
+  },
+  "IPCA+ 2032": {
+   "nome": "Tesouro IPCA+ 2032",
+   "vencimento": "2032-08-15",
+   "indexador": "IPCA+",
+   "pu_compra": 3177.98,
+   "taxa_compra": 7.53,
+   "pu_venda": 3158.04,
+   "taxa_venda": 7.65
   },
   "Renda+ 2045": {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2045",
@@ -32,10 +41,10 @@
    "nome": "Tesouro Renda+ Aposentadoria Extra 2065",
    "vencimento": "2084-12-15",
    "indexador": "IPCA+",
-   "pu_compra": 187.89,
-   "taxa_compra": 7.19,
-   "pu_venda": 178.56,
-   "taxa_venda": 7.31
+   "pu_compra": 187.1,
+   "taxa_compra": 7.2,
+   "pu_venda": 177.81,
+   "taxa_venda": 7.32
   }
  },
  "historico": [
@@ -123,6 +132,35 @@
      "taxa_compra": 7.19,
      "pu_venda": 178.56,
      "taxa_venda": 7.31
+    }
+   }
+  },
+  {
+   "precificacao": "2026-12-10T15:39:00.567",
+   "titulos": {
+    "LTN 2032": {
+     "pu_compra": 509.16,
+     "taxa_compra": 14.38,
+     "pu_venda": 506.49,
+     "taxa_venda": 14.5
+    },
+    "IPCA+ 2032": {
+     "pu_compra": 3177.98,
+     "taxa_compra": 7.53,
+     "pu_venda": 3158.04,
+     "taxa_venda": 7.65
+    },
+    "Renda+ 2045": {
+     "pu_compra": 750.72,
+     "taxa_compra": 7.17,
+     "pu_venda": 729.48,
+     "taxa_venda": 7.29
+    },
+    "Renda+ 2065": {
+     "pu_compra": 187.1,
+     "taxa_compra": 7.2,
+     "pu_venda": 177.81,
+     "taxa_venda": 7.32
     }
    }
   }
