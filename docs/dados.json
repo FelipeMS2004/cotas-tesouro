@@ -1,5 +1,5 @@
 {
- "consultado_em": "2026-12-15T13:30:30-03:00",
+ "consultado_em": "2026-12-15T13:45:25-03:00",
  "erro": null,
  "data": "2026-12-15",
  "precificacao_td": "2026-12-15T13:02:43.370",
@@ -10,15 +10,6 @@
   "LTN 2032"
  ],
  "titulos": {
-  "IPCA+ 2032": {
-   "nome": "Tesouro IPCA+ 2032",
-   "vencimento": "2032-08-15",
-   "indexador": "IPCA+",
-   "pu_compra": 3183.6,
-   "taxa_compra": 7.53,
-   "pu_venda": 3163.67,
-   "taxa_venda": 7.65
-  },
   "LTN 2032": {
    "nome": "Tesouro Prefixado 2032",
    "vencimento": "2032-01-01",
@@ -27,6 +18,15 @@
    "taxa_compra": 14.12,
    "pu_venda": 513.12,
    "taxa_venda": 14.24
+  },
+  "IPCA+ 2032": {
+   "nome": "Tesouro IPCA+ 2032",
+   "vencimento": "2032-08-15",
+   "indexador": "IPCA+",
+   "pu_compra": 3183.6,
+   "taxa_compra": 7.53,
+   "pu_venda": 3163.67,
+   "taxa_venda": 7.65
   },
   "Renda+ 2045": {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2045",
