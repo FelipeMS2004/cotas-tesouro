@@ -1,6 +1,6 @@
 {
- "consultado_em": "2026-12-24T10:45:45-03:00",
- "erro": null,
+ "consultado_em": "2026-12-24T11:00:39-03:00",
+ "erro": "investir: resposta sem títulos ({'TesouroLegado': [], 'Tesouro24x7': []}); resgatar: resposta sem títulos ({'TesouroLegado': [], 'Tesouro24x7': []})",
  "data": "2026-12-23",
  "precificacao_td": "2026-12-23T18:00:04.857",
  "ordem": [
