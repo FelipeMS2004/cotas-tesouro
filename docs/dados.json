@@ -1,8 +1,8 @@
 {
- "consultado_em": "2026-12-28T15:15:30-03:00",
+ "consultado_em": "2026-12-28T15:30:36-03:00",
  "erro": null,
  "data": "2026-12-28",
- "precificacao_td": "2026-12-28T13:03:29.313",
+ "precificacao_td": "2026-12-28T15:21:57.903",
  "ordem": [
   "Renda+ 2065",
   "Renda+ 2045",
@@ -14,19 +14,19 @@
    "nome": "Tesouro Prefixado 2032",
    "vencimento": "2032-01-01",
    "indexador": "Prefixado",
-   "pu_compra": 524.6,
-   "taxa_compra": 13.83,
-   "pu_venda": 521.85,
-   "taxa_venda": 13.95
+   "pu_compra": 525.06,
+   "taxa_compra": 13.81,
+   "pu_venda": 522.31,
+   "taxa_venda": 13.93
   },
   "IPCA+ 2032": {
    "nome": "Tesouro IPCA+ 2032",
    "vencimento": "2032-08-15",
    "indexador": "IPCA+",
-   "pu_compra": 3234.04,
-   "taxa_compra": 7.33,
-   "pu_venda": 3213.86,
-   "taxa_venda": 7.45
+   "pu_compra": 3235.72,
+   "taxa_compra": 7.32,
+   "pu_venda": 3215.54,
+   "taxa_venda": 7.44
   },
   "Renda+ 2045": {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2045",
@@ -41,10 +41,10 @@
    "nome": "Tesouro Renda+ Aposentadoria Extra 2065",
    "vencimento": "2084-12-15",
    "indexador": "IPCA+",
-   "pu_compra": 189.2,
-   "taxa_compra": 7.19,
-   "pu_venda": 179.81,
-   "taxa_venda": 7.31
+   "pu_compra": 190.81,
+   "taxa_compra": 7.17,
+   "pu_venda": 181.34,
+   "taxa_venda": 7.29
   }
  },
  "historico": [
@@ -132,6 +132,35 @@
      "taxa_compra": 7.19,
      "pu_venda": 179.81,
      "taxa_venda": 7.31
+    }
+   }
+  },
+  {
+   "precificacao": "2026-12-28T15:21:57.903",
+   "titulos": {
+    "LTN 2032": {
+     "pu_compra": 525.06,
+     "taxa_compra": 13.81,
+     "pu_venda": 522.31,
+     "taxa_venda": 13.93
+    },
+    "IPCA+ 2032": {
+     "pu_compra": 3235.72,
+     "taxa_compra": 7.32,
+     "pu_venda": 3215.54,
+     "taxa_venda": 7.44
+    },
+    "Renda+ 2045": {
+     "pu_compra": 757.74,
+     "taxa_compra": 7.16,
+     "pu_venda": 736.33,
+     "taxa_venda": 7.28
+    },
+    "Renda+ 2065": {
+     "pu_compra": 190.81,
+     "taxa_compra": 7.17,
+     "pu_venda": 181.34,
+     "taxa_venda": 7.29
     }
    }
   }
