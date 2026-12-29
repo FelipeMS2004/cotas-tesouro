@@ -1,8 +1,8 @@
 {
- "consultado_em": "2026-12-29T11:45:25-03:00",
+ "consultado_em": "2026-12-29T12:00:42-03:00",
  "erro": null,
  "data": "2026-12-29",
- "precificacao_td": "2026-12-29T09:43:44.433",
+ "precificacao_td": "2026-12-29T11:57:52.480",
  "ordem": [
   "Renda+ 2065",
   "Renda+ 2045",
@@ -14,37 +14,37 @@
    "nome": "Tesouro Prefixado 2032",
    "vencimento": "2032-01-01",
    "indexador": "Prefixado",
-   "pu_compra": 522.81,
-   "taxa_compra": 13.92,
-   "pu_venda": 519.81,
-   "taxa_venda": 14.04
+   "pu_compra": 523.27,
+   "taxa_compra": 13.9,
+   "pu_venda": 520.26,
+   "taxa_venda": 14.02
   },
   "IPCA+ 2032": {
    "nome": "Tesouro IPCA+ 2032",
    "vencimento": "2032-08-15",
    "indexador": "IPCA+",
-   "pu_compra": 3220.55,
-   "taxa_compra": 7.42,
-   "pu_venda": 3198.83,
-   "taxa_venda": 7.54
+   "pu_compra": 3225.59,
+   "taxa_compra": 7.39,
+   "pu_venda": 3203.83,
+   "taxa_venda": 7.51
   },
   "Renda+ 2045": {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2045",
    "vencimento": "2064-12-15",
    "indexador": "IPCA+",
-   "pu_compra": 747.33,
-   "taxa_compra": 7.22,
-   "pu_venda": 725.87,
-   "taxa_venda": 7.34
+   "pu_compra": 754.51,
+   "taxa_compra": 7.18,
+   "pu_venda": 732.83,
+   "taxa_venda": 7.3
   },
   "Renda+ 2065": {
    "nome": "Tesouro Renda+ Aposentadoria Extra 2065",
    "vencimento": "2084-12-15",
    "indexador": "IPCA+",
-   "pu_compra": 186.9,
-   "taxa_compra": 7.22,
-   "pu_venda": 177.54,
-   "taxa_venda": 7.34
+   "pu_compra": 190.1,
+   "taxa_compra": 7.18,
+   "pu_venda": 180.58,
+   "taxa_venda": 7.3
   }
  },
  "historico": [
@@ -74,6 +74,35 @@
      "taxa_compra": 7.22,
      "pu_venda": 177.54,
      "taxa_venda": 7.34
+    }
+   }
+  },
+  {
+   "precificacao": "2026-12-29T11:57:52.480",
+   "titulos": {
+    "LTN 2032": {
+     "pu_compra": 523.27,
+     "taxa_compra": 13.9,
+     "pu_venda": 520.26,
+     "taxa_venda": 14.02
+    },
+    "IPCA+ 2032": {
+     "pu_compra": 3225.59,
+     "taxa_compra": 7.39,
+     "pu_venda": 3203.83,
+     "taxa_venda": 7.51
+    },
+    "Renda+ 2045": {
+     "pu_compra": 754.51,
+     "taxa_compra": 7.18,
+     "pu_venda": 732.83,
+     "taxa_venda": 7.3
+    },
+    "Renda+ 2065": {
+     "pu_compra": 190.1,
+     "taxa_compra": 7.18,
+     "pu_venda": 180.58,
+     "taxa_venda": 7.3
     }
    }
   }
