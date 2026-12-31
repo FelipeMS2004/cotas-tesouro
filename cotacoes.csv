@@ -7123,3 +7123,7 @@ data,horario,capturado_as,titulo,pu_compra,taxa_compra,pu_venda,taxa_venda,preci
 2026-12-31,manual,18:30,Renda+ 2045,,,,,,venda: curl_cffi HTTP 500 | requests HTTP 500; compra: curl_cffi HTTP 500 | requests HTTP 500
 2026-12-31,manual,18:30,IPCA+ 2032,,,,,,venda: curl_cffi HTTP 500 | requests HTTP 500; compra: curl_cffi HTTP 500 | requests HTTP 500
 2026-12-31,manual,18:30,LTN 2032,,,,,,venda: curl_cffi HTTP 500 | requests HTTP 500; compra: curl_cffi HTTP 500 | requests HTTP 500
+2026-12-31,manual,18:45,Renda+ 2065,,,,,,venda: curl_cffi HTTP 500 | requests HTTP 500; compra: curl_cffi HTTP 500 | requests HTTP 500
+2026-12-31,manual,18:45,Renda+ 2045,,,,,,venda: curl_cffi HTTP 500 | requests HTTP 500; compra: curl_cffi HTTP 500 | requests HTTP 500
+2026-12-31,manual,18:45,IPCA+ 2032,,,,,,venda: curl_cffi HTTP 500 | requests HTTP 500; compra: curl_cffi HTTP 500 | requests HTTP 500
+2026-12-31,manual,18:45,LTN 2032,,,,,,venda: curl_cffi HTTP 500 | requests HTTP 500; compra: curl_cffi HTTP 500 | requests HTTP 500
