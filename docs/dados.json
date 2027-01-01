@@ -1,6 +1,6 @@
 {
- "consultado_em": "2026-12-31T18:45:25-03:00",
- "erro": "investir: curl_cffi HTTP 500 | requests HTTP 500; resgatar: curl_cffi HTTP 500 | requests HTTP 500",
+ "consultado_em": "2027-01-01T09:00:32-03:00",
+ "erro": null,
  "data": "2026-12-30",
  "precificacao_td": "2026-12-30T18:00:05.353",
  "ordem": [
